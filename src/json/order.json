@@ -1,0 +1,52 @@
+{
+    "_id": { "$oid": "674178f56f4f4917a6af1613" },
+    "store_id": { "$oid": "63d08dbf020d7e16b2b2f716" },
+    "product_id": { "$oid": "63d08dbf020d7e16b2b2f717" },
+    "order_id": "ord-1098u",
+    "seller_id": { "$oid": "63d08dbf020d7e16b2b2f718" },
+    "products": [
+      { "$oid": "63d08dbf020d7e16b2b2f719" },
+      { "$oid": "63d08dbf020d7e16b2b2f720" }
+    ],
+    "subtotal": { "$numberInt": "5000" },
+    "discount": { "$numberInt": "500" },
+    "tax": { "$numberInt": "400" },
+    "shipping_fee": { "$numberInt": "200" },
+    "total_amount": { "$numberInt": "5100" },
+    "currency": "INR",
+    "payment_status": "Paid",
+    "payment_method": "Credit Card",
+    "order_status": "Delivered",
+    "fulfillment_status": "Complete",
+    "shipping_address": {
+      "name": "Meera Kapoor",
+      "address_line1": "12 Sunrise Lane",
+      "address_line2": "Tower B",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "postal_code": "380001",
+      "country": "India",
+      "phone": "+91-1098765432",
+      "_id": { "$oid": "674178f56f4f4917a6af1614" }
+    },
+    "billing_address": {
+      "name": "Meera Kapoor",
+      "address_line1": "12 Sunrise Lane",
+      "address_line2": "Tower B",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "postal_code": "380001",
+      "country": "India",
+      "phone": "+91-1098765432",
+      "_id": { "$oid": "674178f56f4f4917a6af1615" }
+    },
+    "shipment_details": {
+      "carrier": "Delhivery",
+      "tracking_number": "DL987654321IN",
+      "estimated_delivery_date": { "$date": { "$numberLong": "1733563200000" } },
+      "_id": { "$oid": "674178f56f4f4917a6af1616" }
+    },
+    "createdAt": { "$date": { "$numberLong": "1732352053572" } },
+    "updatedAt": { "$date": { "$numberLong": "1732352053572" } },
+    "__v": { "$numberInt": "0" }
+  }
