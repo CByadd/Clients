@@ -1,23 +1,19 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import Amazon from './layouts/amazon';
-import Home from './pages/Home';
-import './App.css';
+import { useState } from 'react'
+
+import './App.css'
+import Amazon from './layouts/amazon'
 import Flipkart from './layouts/flipkart';
-import Shopify from './layouts/shopify';
+import Shopify from './layouts/shopify'
+import Home from './pages/Home';
 
 function App() {
+  const [count, setCount] = useState(0)
+
   return (
-    <Router>
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/amazon" element={<Amazon />} />
-        <Route path="/flipkart" element={<Flipkart/>} />
-        <Route path="/shopify" element={<Shopify/>} />
-        
-        
-      </Routes>
-    </Router>
-  );
+    <>
+ <Home/>
+    </>
+  )
 }
 
-export default App;
+export default App

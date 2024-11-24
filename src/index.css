@@ -3,60 +3,40 @@
 *{
   padding: 0;
   margin: 0;
-
   font-family: "Rubik", serif;
 }
 
 body{
-  display: flex;
-  position: relative;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 100dvw;
-  height: 100%;
-  overflow-x: hidden;
-  background: whitesmoke;
+width: 100dvw;
+height: auto;
+overflow-x: hidden;
+display: flex;
+position: relative;
+flex-direction: row;
+flex-wrap: nowrap;
+  /* flex: 1; */
 
 }
 
-.navbar{
-  width: 100dvw;
-  height: 5rem;
-  background: #FF9900;
-  display: flex;
-  align-items: center;
-  font-size: 24px;
-  font-weight: 800;
-  color: white;
-  padding-left: 20px;
-  /* padding-right: 20px; */
-  justify-content: space-between;
-  
-}
-
-.navbar span {
-  margin-right: 4rem;
-  gap: 3rem;
-  font-size: 30px;
-  display: flex;
-}
 
 h1{
   margin: 20px;
+  color:rgb(71, 66, 66);
 }
 
 .productdisplaycontainer,.orderboxdisplaycontainer{
-  width: 100%;
+  width: max-content;
   height: max-content;
   display: flex;
   align-items: center;
   /* justify-content: center; */
   /* background: red; */
+  overflow: hidden;
   gap: 1rem;
   flex-wrap: wrap;
   flex: 1;
   padding: 20px;
+  flex-direction: column;
 }
 
 .product-box{
@@ -106,35 +86,14 @@ h1{
 gap: .4rem;
 }
 
-.shopify{
-  background: #96bf48;
-}
-
-.flipkart{
-  background: #1F74BA;
-}
 
 .homecontainer{
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 100dvh;
-  width: 100dvw;
-  flex-direction: column;
-  gap: 1rem;
-}
-.homecontainer span{
-  gap: 2rem;
   display: flex;
 }
 
-.homecontainer span button{
-  width: 120px;
-  height: 3rem;
-  border-radius: .5rem;
-  border: 1px solid black;
-  cursor: pointer;
 
 
+
+.logincontainerholder form input::placeholder{
+  color: rgb(32, 32, 32);
 }

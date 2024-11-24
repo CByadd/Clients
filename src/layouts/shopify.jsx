@@ -52,6 +52,7 @@ const productData = {
     createdAt: "2024-11-24T12:32:15.812Z",
     updatedAt: "2024-11-24T12:32:15.812Z",
     version: 0,
+    inventory:27,
   };
   
   const orderData = {
@@ -107,19 +108,17 @@ const productData = {
 const Shopify = () => {
   return (
     <div>
-        <div className="navbar shopify">Shopify Products & Orders <span><Link to='/'><a><GoHomeFill /></a></Link> <a><FaUser /></a></span></div>
-        <h1>Your Products:</h1>
+        {/* <div className="navbar shopify">Shopify Products & Orders <span><Link to='/'><a><GoHomeFill /></a></Link> <a><FaUser /></a></span></div> */}
+        <h1>Shopify:</h1>
         <div className="productdisplaycontainer">
-            
-            <Productbox product={productData}/>
-            <Productbox product={productData}/>
+           
             <Productbox product={productData}/>
             <Productbox product={productData}/>
         </div>
-        <h1>New Orders</h1>
+        {/* <h1>New Orders</h1>
         <div className="orderboxdisplaycontainer">
             <Orderbox data={orderData}/>
-        </div>
+        </div> */}
     </div>
   )
 }
